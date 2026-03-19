@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Trained model files
+model/
+Model_Daily/
+*.h5
+*.keras
+*.pb
+saved_model/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

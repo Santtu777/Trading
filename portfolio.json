@@ -1,0 +1,6 @@
+{
+  "title": "Algorithmic Trading Bots",
+  "summary": "Two Python-based algorithmic trading bots that connect to Interactive Brokers via the IB API and use TensorFlow ML models to automate buy/sell decisions. The intraday bot trades on 1-minute bars using VWAP and EMA indicators, while the daily bot feeds 60-day OHLCV sequences into an LSTM model to predict next-day price direction.",
+  "tags": ["python", "tensorflow", "pandas", "numpy", "scikit-learn", "interactive-brokers", "machine-learning", "algorithmic-trading", "lstm"],
+  "demo": null
+}
